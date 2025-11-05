@@ -1,0 +1,28 @@
+{
+    "best_parameters": {
+        "pivot": 3,
+        "sl_mult": 1.0012842983119126,
+        "tp_mult": 2.665931075807247,
+        "tf_filter": "1h+4h"
+    },
+    "summary_train": {
+        "trades": 123,
+        "wins": 41,
+        "losses": 39,
+        "closed_no_hit": 43,
+        "win_rate_pct": 51.25,
+        "net_pnl_dollars": 12183.873268889713,
+        "days_triggered": 123,
+        "flash_trades": 4
+    },
+    "summary_test": {
+        "trades": 44,
+        "wins": 11,
+        "losses": 24,
+        "closed_no_hit": 9,
+        "win_rate_pct": 31.428571428571427,
+        "net_pnl_dollars": 3058.9959959860466,
+        "days_triggered": 44,
+        "flash_trades": 2
+    }
+}

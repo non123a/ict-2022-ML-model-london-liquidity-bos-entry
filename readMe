@@ -1,0 +1,1 @@
+I want to change the strategy, still wnat the ML version, identify london high and low, when price sweep london high or low that in the same direction as 1h and 4h, after the sweep as soon as price close and bos we enter, using the highest or lowest point of the sweep then target other london side that havent sweep.
